@@ -1,0 +1,3 @@
+# Output of dev/run-headless.sh (screenshots, results.json, demo.mp4).
+# Rewritten on every run; regenerate with the script.
+dev/screenshots/

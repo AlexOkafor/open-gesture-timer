@@ -1,0 +1,7 @@
+{
+  "uuid": "drag-timer-test-driver@open-ges-timer",
+  "name": "Drag Timer test driver",
+  "description": "Development only. Drives Drag Timer with a virtual pointer inside a headless shell, saves screenshots, then quits the shell. Never enable this in a real session.",
+  "shell-version": ["50"],
+  "url": ""
+}

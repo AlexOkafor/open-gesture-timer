@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.drag-timer" path="/org/gnome/shell/extensions/drag-timer/">
+    <key name="hours-per-screen" type="i">
+      <default>12</default>
+      <range min="1" max="24"/>
+      <summary>Hours covered by a full-height drag</summary>
+      <description>The timer length reached by dragging from the top bar to the bottom of the screen.</description>
+    </key>
+    <key name="sound-file" type="s">
+      <default>''</default>
+      <summary>Sound played when a timer finishes</summary>
+      <description>Path of an audio file (WAV, OGG, Opus, FLAC or MP3). Empty plays the system alarm sound.</description>
+    </key>
+  </schema>
+</schemalist>

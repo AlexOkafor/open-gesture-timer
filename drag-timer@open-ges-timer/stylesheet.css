@@ -1,0 +1,70 @@
+.drag-timer-countdown {
+    font-feature-settings: "tnum";
+    padding-left: 4px;
+}
+
+/* The cord and bob drawn while dragging take their colour from here:
+   the system accent colour. */
+.drag-timer-line {
+    color: -st-accent-color;
+}
+
+.drag-timer-bubble {
+    background-color: rgba(28, 28, 30, 0.94);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 14px;
+    padding: 8px 16px;
+    color: #ffffff;
+}
+
+.drag-timer-bubble-duration {
+    font-size: 1.5em;
+    font-weight: bold;
+    font-feature-settings: "tnum";
+}
+
+.drag-timer-bubble-due {
+    font-size: 0.95em;
+    color: rgba(255, 255, 255, 0.7);
+    font-feature-settings: "tnum";
+}
+
+.drag-timer-bubble.cancel .drag-timer-bubble-duration {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.drag-timer-hint {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.9em;
+}
+
+/* A timer in the list. The row is created without the stock hover
+   behaviour (see TimerRow), so the highlight comes from here. */
+.drag-timer-row {
+    min-width: 17em;
+}
+
+.drag-timer-row:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.drag-timer-row-detail {
+    font-size: 0.9em;
+    color: rgba(255, 255, 255, 0.65);
+    font-feature-settings: "tnum";
+}
+
+.drag-timer-row-entry {
+    margin: 0 0 2px 0;
+    padding: 4px 8px;
+    min-height: 0;
+}
+
+.drag-timer-remove {
+    padding: 4px;
+    border-radius: 99px;
+}
+
+.drag-timer-remove:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+}

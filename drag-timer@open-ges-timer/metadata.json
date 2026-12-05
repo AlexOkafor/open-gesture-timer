@@ -1,0 +1,8 @@
+{
+  "uuid": "drag-timer@open-ges-timer",
+  "name": "Drag Timer",
+  "description": "Drag the top-bar icon down to set a timer. The further you drag, the longer the timer.",
+  "shell-version": ["50"],
+  "settings-schema": "org.gnome.shell.extensions.drag-timer",
+  "url": ""
+}
