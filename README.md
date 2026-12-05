@@ -3,6 +3,10 @@
 A GNOME Shell extension: drag the top-bar icon down to set a timer. The
 further you drag, the longer the timer. Prototype, for GNOME Shell 50.
 
+![Dragging the icon down to set a 45-minute timer, naming it from the list, then a one-minute timer finishing](docs/demo.gif)
+
+The same recording as a sharper, smaller video: [docs/demo.webm](docs/demo.webm).
+
 ## Using it
 
 - **Drag the icon down** to set a timer. An elastic cord stretches from the
@@ -19,6 +23,10 @@ further you drag, the longer the timer. Prototype, for GNOME Shell 50.
   a notification that stays up until dismissed, with a "Remind me in 5
   minutes" button.
 
+| Dragging | Naming a timer | When it finishes |
+| :---: | :---: | :---: |
+| <img src="docs/images/drag.png" alt="The cord stretched from the top-bar icon to the pointer, with a bubble reading 5 h" width="260"> | <img src="docs/images/naming.png" alt="The timer list with a name being typed into a timer's row" width="260"> | <img src="docs/images/notification.png" alt="A notification titled with the timer's name and a Remind me in 5 minutes button" width="300"> |
+
 Dragging from the top bar to the bottom of the screen covers 12 hours. The
 scale is made of equally long steps that grow in value: 1-minute steps up to
 30 min, 5-minute steps up to 2 h, 15-minute steps up to 8 h, 30-minute steps
@@ -30,6 +38,8 @@ hour, and short timers stay easy to hit.
 The list has a **Settings** entry (or run
 `gnome-extensions prefs drag-timer@open-ges-timer`). Both options apply
 straight away, without logging out:
+
+<img src="docs/images/settings.png" alt="The settings window, with the hours for a full-height drag and the timer sound" width="520">
 
 - **Hours for a full-height drag**, 1 to 24, default 12.
 - **Timer sound**: an audio file to play when a timer finishes, instead of
@@ -106,6 +116,11 @@ dev/run-headless.sh demo
 ```
 
 records `dev/screenshots/demo.mp4` (needs ffmpeg, takes about six minutes).
+
+`dev/screenshots/` is not kept in Git. The pictures in this README are
+copies under `docs/`: cropped screenshots in `docs/images/`, and the demo
+converted with ffmpeg (cropped to the right-hand 960x620 of the screen,
+scaled to 768 wide and 15 frames a second for the GIF).
 
 The driver lives in `dev/drag-timer-test-driver@open-ges-timer`. It quits the
 shell when it finishes, so never enable it in a real session.

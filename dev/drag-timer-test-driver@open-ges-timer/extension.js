@@ -490,7 +490,8 @@ export default class DragTimerTestDriver extends Extension {
 
         // 6. A timer coming due raises a notification, titled with its name
         // and using the chosen sound file (half a second of silence here).
-        const tone = GLib.build_filenamev([this._outDir, 'silent-tone.wav']);
+        // Named like a real choice because it shows in the settings screenshot.
+        const tone = GLib.build_filenamev([this._outDir, 'soft-chime.wav']);
         const wav = new Uint8Array(44 + 8000);
         const view = new DataView(wav.buffer);
         [...'RIFF'].forEach((c, i) => wav[i] = c.charCodeAt(0));
