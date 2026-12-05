@@ -3,6 +3,11 @@
 A GNOME Shell extension: drag the top-bar icon down to set a timer. The
 further you drag, the longer the timer. Prototype, for GNOME Shell 50.
 
+Inspired by [Gestimer](https://maddin.io/gestimer/), a reminder app for
+macOS with the same drag-from-the-menu-bar gesture. This is an independent
+project written from scratch for GNOME; it is not affiliated with Gestimer
+and uses none of its code or artwork.
+
 ![Dragging the icon down to set a 45-minute timer, naming it from the list, then a one-minute timer finishing](docs/demo.gif)
 
 The same recording as a sharper, smaller video: [docs/demo.webm](docs/demo.webm).
